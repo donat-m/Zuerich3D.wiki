@@ -3,10 +3,10 @@
 * Donat Müller (donat)
 * Leonard Ngu (leonard)
 * Phil Owitti (phil)
-* Denis (denis)
-* Imran (imran)
-* Atep (atep)
-* Marco (marco)
+* Denis Kliuch (denis)
+* Muhammad Imran Siddique (imran)
+* Atep M. (atep)
+* Marco M. (marco)
 
 ## Roles
 * Project Lead / Programing Java / CI - donat
