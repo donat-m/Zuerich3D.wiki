@@ -6,6 +6,7 @@
 * Denis (denis)
 * Imran (imran)
 * Atep (atep)
+* Marco (marco)
 
 ## Roles
 * Project Lead / Programing Java / CI - donat
@@ -14,3 +15,4 @@
 * Head of Programing C#, JavaScript - denis
 * Art Director 3D Model Designer - atep
 * Programming GIS / Scripting / Build tools - imran
+* Head of Marketing - Marco
