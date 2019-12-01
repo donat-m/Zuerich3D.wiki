@@ -9,10 +9,10 @@
 * Marco M. (marco)
 
 ## Roles
-* Project Lead / Programing Java / CI - donat
-* Lead of Game Development - leonard
-* Head of GIS Facade rendering - phil
-* Head of Programing C#, JavaScript - denis
-* Art Director 3D Model Designer - atep
-* Programming GIS / Scripting / Build tools - imran
-* Head of Marketing - Marco
+* Project Lead / Programing Java / CI - _donat_
+* Lead of Game Development - _leonard_
+* Head of GIS Facade rendering - _phil_
+* Head of Programing C#, JavaScript - _denis_
+* Art Director 3D Model Designer - _atep_
+* Programming GIS / Scripting / Build tools - _imran_
+* Head of Marketing - _marco_
