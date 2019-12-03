@@ -5,7 +5,7 @@
 * Phil Owitti (phil)
 * Denis Kliuch (denis)
 * Muhammad Imran Siddique (imran)
-* Atep M. (atep)
+* Atep M. (atep) - _atepdell@gmail.com_
 * Marco M. (marco)
 
 ## Roles
