@@ -3,7 +3,7 @@
 * Donat Müller (donat) - _zuerich3d.org@protonmail.com_
 * Leonard Ngu (leonard)
 * Phil Owitti (phil)
-* Denis Kliuch (denis)
+* Denis Kliuch (denis) - _info@whimsy.software_
 * Muhammad Imran Siddique (imran)
 * Atep M. (atep) - _atepdell@gmail.com_
 * Marco M. (marco)
