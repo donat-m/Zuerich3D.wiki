@@ -1,1 +1,1 @@
-Home | Zürich 3D in the Matrix | Team Members | Finalize Architecture
+[Home](https://github.com/donat-m/Zuerich3D/wiki) | Zürich 3D in the Matrix | Team Members | Finalize Architecture
