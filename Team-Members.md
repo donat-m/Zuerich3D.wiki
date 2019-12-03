@@ -1,6 +1,6 @@
 # Project members and roles
 ## Members
-* Donat Müller (donat)
+* Donat Müller (donat) - _zuerich3d.org@protonmail.com_
 * Leonard Ngu (leonard)
 * Phil Owitti (phil)
 * Denis Kliuch (denis)
