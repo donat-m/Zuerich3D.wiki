@@ -1,8 +1,8 @@
 # Project members and roles
 ## Members
 * Donat Müller (donat) - _zuerich3d.org@protonmail.com_
-* Leonard Ngu (leonard)
-* Phil Owitti (phil)
+* Leonard Ngu (leonard) - _ngu.leonard@gmail.com_
+* Phil Owitti (phil) - _gis.analyser@gmail.com_
 * Denis Kliuch (denis) - _info@whimsy.software_
 * Muhammad Imran Siddique (imran) - _Newton.imran@gmail.com_
 * Atep M. (atep) - _atepdell@gmail.com_
