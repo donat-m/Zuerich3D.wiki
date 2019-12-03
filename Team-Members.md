@@ -6,7 +6,7 @@
 * Denis Kliuch (denis) - _info@whimsy.software_
 * Muhammad Imran Siddique (imran) - _Newton.imran@gmail.com_
 * Atep M. (atep) - _atepdell@gmail.com_
-* Marco M. (marco)
+* Marco Malinverno (marco) - _malinverno@yahoo.com_
 
 ## Roles
 * Project Lead / Programing Java / CI - _donat_
