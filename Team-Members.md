@@ -4,7 +4,7 @@
 * Leonard Ngu (leonard)
 * Phil Owitti (phil)
 * Denis Kliuch (denis) - _info@whimsy.software_
-* Muhammad Imran Siddique (imran)
+* Muhammad Imran Siddique (imran) - _Newton.imran@gmail.com_
 * Atep M. (atep) - _atepdell@gmail.com_
 * Marco M. (marco)
 
